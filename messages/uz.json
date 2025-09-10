@@ -1,0 +1,13 @@
+{
+  "title": "Udemy Clone",
+  "auth": {
+    "login": "Kirish",
+    "register": "Qayd etish",
+    "email": "Pochta",
+    "password": "Parol",
+    "continue_with_google": "Google bilan davom etish"
+  },
+  "example": {
+    "api_says": "API javob berdi"
+  }
+}

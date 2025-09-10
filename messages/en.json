@@ -1,0 +1,14 @@
+{
+  "title": "Udemy Clone",
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "continue_with_google": "Continue with Google"
+  },
+  "example": {
+    "api_says": "API says"
+  }
+  
+}

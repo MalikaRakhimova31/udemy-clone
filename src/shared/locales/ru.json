@@ -1,0 +1,13 @@
+{
+  "title": "Клон Udemy",
+  "auth": {
+    "login": "Войти",
+    "register": "Зарегистрироваться",
+    "email": "Эл. почта",
+    "password": "Пароль",
+    "continue_with_google": "Продолжить с Google"
+  },
+  "example": {
+    "api_says": "API отвечает"
+  }
+}
